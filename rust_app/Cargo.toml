@@ -1,0 +1,10 @@
+[package]
+name = "rust_app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rust_lib = { path = "../rust_lib" }
+
+[build-dependencies]
+cc = "1"
